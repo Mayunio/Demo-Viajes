@@ -1,27 +1,297 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <title>Mejora Turística</title>
-    <link rel="stylesheet" href="styles_actualizado.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sur de Chile | Destinos y paquetes turísticos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles_actualizado.css" />
 </head>
 <body>
+  <header class="hero" id="inicio">
+    <nav class="navbar">
+      <div class="logo">Sur de Chile</div>
+      <ul class="nav-links">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#beneficios">Beneficios</a></li>
+        <li><a href="#prueba-social">Opiniones</a></li>
+        <li><a href="#paquetes">Paquetes</a></li>
+      </ul>
+      <button class="menu-btn" id="menuBtn" aria-label="Abrir menú">☰</button>
+    </nav>
 
-    <section class="social-grid">
-        <article class="testimonial-card featured-testimonial">
+    <div class="hero-content">
+      <div class="hero-text">
+        <p class="tag">1. Atracción</p>
+        <h1>Escápate por un día a los paisajes más increíbles del sur de Chile</h1>
+        <p>
+          Descubre paquetes ida y vuelta diseñados para vivir una experiencia visual, cómoda y memorable en destinos como
+          <strong>Torres del Paine, Puerto Varas, Chiloé, Pucón y Valdivia</strong>.
+        </p>
+        <div class="hero-buttons">
+          <a href="#paquetes" class="btn btn-primary">Reservar ahora</a>
+          <a href="#beneficios" class="btn btn-secondary">Ver beneficios</a>
+        </div>
+      </div>
 
-            <div class="stars">★★★★★</div>
+      <aside class="hero-card">
+        <p class="card-step">Viaje destacado</p>
+        <h3>Torres del Paine Full Day</h3>
+        <ul>
+          <li>Salida y regreso el mismo día</li>
+          <li>Guía acompañante durante el recorrido</li>
+          <li>Paradas panorámicas incluidas</li>
+          <li>Ideal para una escapada rápida</li>
+        </ul>
+      </aside>
+    </div>
+  </header>
 
-            <p class="comentario">
-                “La experiencia a Torres del Paine fue el paquete más completo. 
-                Todo estaba claro, se veía profesional y reservar fue muy simple.”
-            </p>
+  <main>
+    <section class="section benefits" id="beneficios">
+      <div class="section-title centered">
+        <p class="mini-title">2. Interés</p>
+        <h2>Beneficios que hacen más fácil decidir tu próximo viaje</h2>
+        <p class="section-subtext">
+          La landing ahora guía mejor al usuario: primero capta atención, luego explica beneficios, después genera confianza y finalmente lleva a la acción.
+        </p>
+      </div>
 
-            <strong>Camila R.</strong>
-            <span class="autor">Viajera de Santiago</span>
-
+      <div class="benefit-grid">
+        <article class="benefit-card">
+          <span class="benefit-number">01</span>
+          <h3>Ida y vuelta en un día</h3>
+          <p>No necesitas planificar alojamiento. Sales, disfrutas y vuelves el mismo día.</p>
         </article>
+
+        <article class="benefit-card">
+          <span class="benefit-number">02</span>
+          <h3>Destinos top del sur</h3>
+          <p>Incluye lugares altamente atractivos y reconocidos por sus paisajes y experiencia turística.</p>
+        </article>
+
+        <article class="benefit-card">
+          <span class="benefit-number">03</span>
+          <h3>Compra más clara</h3>
+          <p>La información está ordenada para que el usuario entienda rápido qué incluye cada paquete.</p>
+        </article>
+
+        <article class="benefit-card">
+          <span class="benefit-number">04</span>
+          <h3>Experiencia visual más profesional</h3>
+          <p>La propuesta transmite más confianza gracias a una mejor jerarquía, color y llamados a la acción.</p>
+        </article>
+      </div>
     </section>
 
+    <section class="section destinations" id="destinos">
+      <div class="section-title">
+        <p class="mini-title">Destinos destacados</p>
+        <h2>Lugares que convierten una escapada en una experiencia inolvidable</h2>
+      </div>
+
+      <div class="cards">
+        <article class="card">
+          <div class="card-image torres"></div>
+          <div class="card-content">
+            <h3>Torres del Paine</h3>
+            <p>El destino más icónico de la Patagonia chilena, ideal para quienes buscan impacto visual y naturaleza a gran escala.</p>
+            <span class="badge">Patagonia</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-image puertovaras"></div>
+          <div class="card-content">
+            <h3>Puerto Varas</h3>
+            <p>Ciudad encantadora con lago, volcanes y una atmósfera sureña perfecta para una escapada relajada.</p>
+            <span class="badge">Lagos y volcanes</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-image chiloe"></div>
+          <div class="card-content">
+            <h3>Chiloé</h3>
+            <p>Tradición, arquitectura patrimonial y gastronomía local en una experiencia distinta y muy recordable.</p>
+            <span class="badge">Cultura y tradición</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-image pucon"></div>
+          <div class="card-content">
+            <h3>Pucón</h3>
+            <p>Un destino que mezcla aventura, energía y paisajes volcánicos con mucho atractivo para viajeros activos.</p>
+            <span class="badge">Aventura</span>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-image valdivia"></div>
+          <div class="card-content">
+            <h3>Valdivia</h3>
+            <p>Ideal para quienes buscan un viaje más tranquilo, con ríos, feria local y naturaleza integrada a la ciudad.</p>
+            <span class="badge">Ríos y naturaleza</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section social-proof" id="prueba-social">
+      <div class="section-title centered">
+        <p class="mini-title">3. Deseo</p>
+        <h2>Prueba social para generar confianza antes de reservar</h2>
+        <p class="section-subtext">Estas opiniones ayudan a reforzar el deseo de compra antes de mostrar el CTA principal.</p>
+      </div>
+
+      <div class="social-grid">
+        <article class="testimonial-card featured-testimonial">
+          <div class="stars">★★★★★</div>
+          <p>“La experiencia a Torres del Paine fue el paquete más completo. Todo estaba claro, se veía profesional y reservar fue muy simple.”</p>
+          <strong>Camila R.</strong>
+          <span>Viajera de Santiago</span>
+        </article>
+
+        <article class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>“Me gustó que el viaje fuera ida y vuelta en el día. Se siente práctico y la página da confianza desde el primer vistazo.”</p>
+          <strong>Javier M.</strong>
+          <span>Escapada a Puerto Varas</span>
+        </article>
+
+        <article class="testimonial-card stats-card">
+          <h3>+1.200</h3>
+          <p>personas interesadas en escapadas Full Day</p>
+          <h3>95%</h3>
+          <p>de satisfacción visual con la propuesta</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section packages" id="paquetes">
+      <div class="section-title centered">
+        <p class="mini-title">4. Acción</p>
+        <h2>Elige tu paquete y da el siguiente paso</h2>
+        <p class="section-subtext">El color amarillo queda reservado para los botones principales y para captar la atención en la conversión.</p>
+      </div>
+
+      <div class="package-grid">
+        <article class="package-card featured">
+          <div class="package-top">
+            <p class="package-label">Más solicitado</p>
+            <h3>Torres del Paine Full Day</h3>
+            <p class="package-subtitle">Salida temprana + regreso en la noche</p>
+          </div>
+          <div class="price-row">
+            <span class="price">$89.990</span>
+            <span class="per">por persona</span>
+          </div>
+          <ul class="package-list">
+            <li>Transporte ida y vuelta</li>
+            <li>Paradas panorámicas</li>
+            <li>Tiempo libre para fotos</li>
+            <li>Guía acompañante</li>
+          </ul>
+          <button class="package-btn" data-package="Torres del Paine Full Day">Reservar paquete</button>
+        </article>
+
+        <article class="package-card">
+          <div class="package-top">
+            <p class="package-label">Recomendado</p>
+            <h3>Puerto Varas Express</h3>
+            <p class="package-subtitle">Lago, ciudad y vista al volcán</p>
+          </div>
+          <div class="price-row">
+            <span class="price">$54.990</span>
+            <span class="per">por persona</span>
+          </div>
+          <ul class="package-list">
+            <li>Viaje ida y vuelta en el día</li>
+            <li>Recorrido por costanera</li>
+            <li>Tiempo para almuerzo</li>
+            <li>Paradas fotográficas</li>
+          </ul>
+          <button class="package-btn" data-package="Puerto Varas Express">Reservar paquete</button>
+        </article>
+
+        <article class="package-card">
+          <div class="package-top">
+            <p class="package-label">Cultural</p>
+            <h3>Chiloé Tradición Day Tour</h3>
+            <p class="package-subtitle">Palafitos, ferias y esencia chilota</p>
+          </div>
+          <div class="price-row">
+            <span class="price">$59.990</span>
+            <span class="per">por persona</span>
+          </div>
+          <ul class="package-list">
+            <li>Traslado ida y vuelta</li>
+            <li>Visita a puntos icónicos</li>
+            <li>Tiempo libre para compras</li>
+            <li>Ruta gastronómica sugerida</li>
+          </ul>
+          <button class="package-btn" data-package="Chiloé Tradición Day Tour">Reservar paquete</button>
+        </article>
+
+        <article class="package-card">
+          <div class="package-top">
+            <p class="package-label">Aventura</p>
+            <h3>Pucón Aventura 1 Día</h3>
+            <p class="package-subtitle">Paisajes volcánicos y energía sureña</p>
+          </div>
+          <div class="price-row">
+            <span class="price">$64.990</span>
+            <span class="per">por persona</span>
+          </div>
+          <ul class="package-list">
+            <li>Transporte ida y vuelta</li>
+            <li>Paradas estratégicas</li>
+            <li>Visita al centro de Pucón</li>
+            <li>Orientación turística</li>
+          </ul>
+          <button class="package-btn" data-package="Pucón Aventura 1 Día">Reservar paquete</button>
+        </article>
+
+        <article class="package-card">
+          <div class="package-top">
+            <p class="package-label">Natural</p>
+            <h3>Valdivia Río y Ciudad</h3>
+            <p class="package-subtitle">Una escapada relajada y visual</p>
+          </div>
+          <div class="price-row">
+            <span class="price">$52.990</span>
+            <span class="per">por persona</span>
+          </div>
+          <ul class="package-list">
+            <li>Viaje ida y vuelta</li>
+            <li>Recorrido urbano sugerido</li>
+            <li>Tiempo para feria local</li>
+            <li>Paseo breve por costanera</li>
+          </ul>
+          <button class="package-btn" data-package="Valdivia Río y Ciudad">Reservar paquete</button>
+        </article>
+      </div>
+
+      <div class="final-cta">
+        <div>
+          <p class="mini-title">CTA principal</p>
+          <h2>Reserva hoy y transforma una visita rápida en una experiencia inolvidable</h2>
+          <p>La interfaz ahora usa verde oscuro para confianza, verde claro para beneficios y amarillo para los puntos de conversión.</p>
+        </div>
+        <a href="#inicio" class="btn btn-primary">Quiero mi viaje</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Landing page de turismo del sur de Chile • Estructura AIDA + nueva psicología visual</p>
+  </footer>
+
+  <div class="toast" id="toast">Paquete seleccionado correctamente</div>
+
+  <script src="script_actualizado.js"></script>
 </body>
 </html>
