@@ -1,0 +1,50 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0f172a;
+    color: white;
+    margin: 0;
+    padding: 0;
+}
+
+/* CONTENEDOR */
+.social-grid {
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+}
+
+/* TARJETA */
+.testimonial-card {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 15px;
+    max-width: 500px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+/* ESTRELLAS */
+.stars {
+    color: gold;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+/* TEXTO PRINCIPAL */
+.comentario {
+    color: white;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+/* AUTOR */
+strong {
+    display: block;
+    margin-bottom: 5px;
+}
+
+/* VIAJERA */
+.autor {
+    color: white;
+    font-size: 14px;
+}
